@@ -1,4 +1,4 @@
-# Sehat Dashboard
+# Klinik Agus Dashboard
 
 Dashboard responsif berbahasa Indonesia untuk pendaftaran dan pemantauan kunjungan pasien. Dibuat dengan HTML, CSS, dan JavaScript tanpa dependensi build.
 
